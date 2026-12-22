@@ -7,7 +7,7 @@ description = "A math toolbox"
 keywords = ["math", "data-prcessing"]
 categories = ["Mathematics"]
 readme = "README.md"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/freedeaths/mathbox-rs.git"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
